@@ -10,6 +10,7 @@ Distances are rounded from the public Vallons pin, not a private address. Measur
 
 - [Grand Massif Express main entrance](https://www.openstreetmap.org/node/3664543005): 1,482 m via Route du Nant d’Ant and Route du Grand Massif, shown as 1.5 km / 15 minutes. The map link includes a waypoint to favour the paved route.
 - [Grande Rue](https://www.openstreetmap.org/node/3987099137) beside Place du Gros Tilleul: 992 m via Route de Sixt, shown as 1 km / 10 minutes.
+- [Le Mazot](https://www.openstreetmap.org/way/126623109), 452 Chemin Sur la Ville: about 390 m via Chemin du Mouneau to the pizzeria, shown as 400 m / 4 minutes.
 
 [Samoëns Tourist Office](https://www.samoens.com/en/commerce-service/consignes-a-ski-roland-gay-skiset-a-larrivee-de-la-telecabine-grand-massif-express/) lists paid heated lockers at the upper station, beside Lou Caboëns.
 
