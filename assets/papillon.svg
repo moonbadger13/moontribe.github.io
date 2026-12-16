@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 68" fill="none">
+<title>Papillon</title>
+<g stroke="#16352f" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+  <path id="wing" d="M41 37C37 27 25 11 10 6 6 5 3 6 4 13c2 15 5 23 21 25-7 1-12 5-11 11 1 4 5 4 6 8 2 7 8 8 14 2 4-4 6-11 7-18M40 40C28 33 20 26 15 17M40 42c-6 1-11 5-15 11M41 34C40 24 38 17 33 13"/>
+  <use href="#wing" transform="translate(84 0) scale(-1 1)"/>
+  <path d="M42 33v18"/>
+</g></svg>

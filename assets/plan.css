@@ -1,0 +1,140 @@
+.plan {
+  --line: rgb(22 46 42 / 18%);
+  --muted: #58655e;
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  width: min(48rem, 96vw);
+  max-width: none;
+  max-height: 94vh;
+  max-height: 94dvh;
+  padding: 1.65rem 2rem 2rem;
+  border: 0;
+  border-radius: 1rem;
+  background: var(--paper);
+  color: var(--ink);
+  font-size: .92rem;
+  line-height: 1.35;
+  text-align: left;
+  overscroll-behavior: contain;
+}
+.plan::backdrop { background: rgb(10 24 22 / 64%); backdrop-filter: blur(7px); }
+.plan button {
+  display: grid;
+  place-items: center;
+  background: none;
+  border: 0;
+  font: inherit;
+  color: inherit;
+  padding: 0;
+  border-radius: 50%;
+  cursor: pointer;
+  width: 2.3rem;
+  height: 2.3rem;
+  touch-action: manipulation;
+}
+.plan button:focus-visible { outline: 2px solid #a0623e; outline-offset: 1px; z-index: 2; }
+.plan button:disabled { opacity: .34; cursor: default; }
+.plan-top, .plan-dates, .plan-party, .plan-bottom, .plan-stepper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.plan-top h2 {
+  margin: 0;
+  font: 400 2.65rem/1.1 var(--serif);
+  letter-spacing: -.025em;
+  color: inherit;
+}
+.plan .plan-close, .plan-stepper button { border: 1px solid var(--line); }
+.plan-dates {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr auto;
+  gap: 5%;
+  padding: .85rem 1.15rem;
+  margin: 1.15rem 0 .6rem;
+  background: #e9ebe3;
+  border-radius: .55rem;
+  font-weight: 500;
+}
+.plan small {
+  display: block;
+  font-weight: 400;
+  color: var(--muted);
+  font-size: .76rem;
+}
+.plan-dates small { margin-bottom: .14rem; }
+.plan-total { text-align: right; font-size: .8rem; }
+.plan .plan-clear {
+  display: block;
+  margin-left: auto;
+  font-size: .76rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  height: auto;
+  width: auto;
+  border-radius: 0;
+  padding: .18rem 0;
+}
+.plan-calendar { position: relative; }
+.plan-months, .plan-party {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.2rem;
+}
+.plan .plan-back, .plan .plan-forward { position: absolute; top: .35rem; }
+.plan-back { left: 0; }
+.plan-forward { right: 0; }
+.plan-month {
+  font-weight: 600;
+  text-align: center;
+  line-height: 3rem;
+}
+.plan-month::first-letter { text-transform: uppercase; }
+.plan-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  grid-template-rows: 1.9rem repeat(6, 2.4rem);
+  text-align: center;
+  align-items: center;
+}
+.plan-grid span {
+  color: var(--muted);
+  font-size: .72rem;
+}
+.plan-grid button {
+  width: 100%;
+  height: 100%;
+  font-size: .88rem;
+  border-radius: .28rem;
+  font-variant-numeric: tabular-nums;
+}
+.plan-grid button[aria-current] { text-decoration: underline; text-underline-offset: .2rem; }
+.plan button.plan-range { background: #e1e7de; border-radius: 0; }
+.plan button.plan-edge { background: var(--ink); color: var(--paper); }
+@media (hover: hover) {
+  .plan button:not(.plan-edge, .plan-clear):enabled:hover { background: #dbe0d7; }
+}
+.plan-party { padding: 1.1rem 0; border-block: 1px solid var(--line); margin: .85rem 0 1.35rem; }
+.plan-stepper { font-weight: 500; }
+.plan-stepper div { flex: 1; }
+.plan-stepper button { font-size: 1.2rem; }
+.plan-stepper output { text-align: center; width: 2.2rem; }
+.plan-bottom { gap: 1rem; }
+.plan-bottom p { color: var(--muted); font-size: .82rem; line-height: 1.45; max-width: 28ch; margin: 0; }
+.plan .plan-next { min-height: 3rem; gap: .65rem; }
+.plan-next[aria-disabled="true"] { opacity: .58; pointer-events: none; }
+@media (max-width: 680px) {
+  .plan { width: min(95vw, 28rem); padding: 1rem; }
+  .plan-top h2 { font-size: 2.2rem; }
+  .plan-dates { margin: .8rem 0 .2rem; padding: .65rem; font-size: .82rem; gap: .35rem; }
+  .plan-dates svg { width: .95rem; }
+  .plan-total, .plan .plan-clear { font-size: .7rem; }
+  .plan-months, .plan-party { grid-template-columns: 1fr; gap: .65rem; }
+  .plan-grid { grid-template-rows: 1.7rem repeat(6, clamp(2rem, 4.8dvh, 2.75rem)); }
+  .plan-party { margin: .5rem 0 .8rem; padding: .7rem 0; }
+  .plan-stepper small { display: inline; margin-left: .5rem; }
+  .plan-bottom { flex-direction: column; gap: .65rem; }
+  .plan-bottom p { max-width: none; text-align: center; font-size: .77rem; }
+  .plan-next { width: 100%; justify-content: center; }
+}

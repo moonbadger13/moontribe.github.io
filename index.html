@@ -2,106 +2,190 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f5f2eb">
-  <title>Papillon — A slower kind of alpine stay · Samoëns</title>
-  <meta name="description" content="Your alpine home in Samoëns. Four bedrooms, room for ten, two gardens and ski & bike storage. Discover Papillon and our new renovation vision.">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#162e2a">
+  <title>Papillon — Chalet apartment in Samoëns, French Alps</title>
+  <meta name="description" content="Stay at Papillon in Les Vallons, Samoëns. A chalet apartment for ten with four bedrooms, two gardens and ski and bike storage, within walking distance of the village.">
   <link rel="canonical" href="https://moontribe.app/">
-  <meta property="og:title" content="Papillon — Make room for mountain days.">
-  <meta property="og:description" content="Four bedrooms. Ten guests. One alpine village. Discover Papillon in Samoëns and our new design vision.">
+  <meta property="og:title" content="Papillon · Samoëns, French Alps">
+  <meta property="og:description" content="A chalet apartment for ten in Les Vallons. Explore the rooms, gardens and seasons of Samoëns.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://moontribe.app/">
-  <meta property="og:image" content="https://moontribe.app/images/autumn/living.webp">
-  <meta property="og:image:alt" content="Renovation visualisation of the Papillon living room">
+  <meta property="og:image" content="https://moontribe.app/images/valley.webp">
+  <meta property="og:image:alt" content="Artist’s impression of the French Alps in autumn">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="assets/papillon-mark.svg">
-  <link rel="preload" as="image" href="images/autumn/living.webp">
-  <link rel="stylesheet" href="assets/papillon.css">
-  <script src="assets/papillon.js" defer></script>
+  <link rel="icon" href="assets/papillon.svg">
+  <link rel="preload" href="images/valley.webp" as="image" fetchpriority="high">
+  <link rel="preload" href="assets/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/stay.css">
+  <link rel="stylesheet" href="assets/plan.css">
+  <script defer src="assets/stay.js"></script>
+  <script defer src="assets/plan.js"></script>
 </head>
 <body>
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></symbol>
+  <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+  <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+  <symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4m8-4v4"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+</svg>
 <a class="skip" href="#main" data-fr="Aller au contenu">Skip to content</a>
-<header class="header">
-  <a class="wordmark" href="#top" aria-label="Papillon home"><img class="brand-mark" src="assets/papillon-mark.svg" width="48" height="44" alt=""><span class="brand-name">Papillon<span>SAMOËNS · HAUTE-SAVOIE</span></span></a>
-  <nav id="navigation" aria-label="Main navigation">
+<header class="mast">
+  <a href="#top" class="brand"><span class="butterfly"></span>Papillon</a>
+  <nav id="nav" aria-label="Navigation">
     <a href="#the-apartment" data-fr="L’appartement">The apartment</a>
-    <a href="#spaces" data-fr="Les espaces">The spaces</a>
-    <a href="#outside" data-fr="Les jardins">The gardens</a>
-    <a href="#samoens" data-fr="Au fil des saisons">The seasons</a>
-    <a href="#map" data-fr="Accès">Map</a>
+    <a href="#spaces" data-fr="Galerie">Gallery</a>
+    <a href="#samoens" data-fr="Les saisons">Seasons</a>
+    <a href="#map" data-fr="Accès">Location</a>
   </nav>
-  <div class="header-tools">
-    <div class="languages" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><span>/</span><button type="button" data-lang="fr" aria-pressed="false">FR</button></div>
-    <a class="button small" href="https://www.airbnb.com/rooms/1277621739729972893" target="_blank" rel="noopener noreferrer"><span data-fr="Réserver">Plan your stay</span><span aria-hidden="true">↗</span></a>
-    <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false" aria-label="Open menu"><span></span><span></span></button>
+  <div class="controls">
+    <div class="languages"><button data-lang="en" lang="en" aria-pressed="true">EN</button><span>/</span><button data-lang="fr" lang="fr" aria-pressed="false">FR</button></div>
+    <a data-plan class="pill pale" href="https://www.airbnb.com/rooms/1277621739729972893" target="_blank" rel="noopener">
+      <svg class="icon"><use href="#calendar"/></svg><span data-fr="Disponibilités">Check dates</span>
+    </a>
+    <button class="menu" aria-expanded="false" aria-label="Menu" aria-controls="nav"><i></i><i></i></button>
   </div>
 </header>
 <main id="main">
-  <section class="hero" id="top">
-    <img src="images/autumn/living.webp" width="1800" height="833" fetchpriority="high" alt="Warm oak and linen living room — renovation visualisation" data-alt-fr="Salon chaleureux en chêne et lin — visualisation du projet">
-    <div class="hero-overlay"></div>
-    <div class="hero-content">
-      <p class="eyebrow" data-fr="Un chez-vous dans les Alpes françaises">Your home in the French Alps</p>
-      <h1 data-fr="Les montagnes dehors.<br><em>Les vôtres, tout près.</em>">Mountain days.<br><em>Your people, closer.</em></h1>
-      <p class="hero-copy" data-fr="Un appartement de quatre chambres à Samoëns, pour les grandes tablées et les journées au grand air.">A four-bedroom retreat in Samoëns.<br>For long lunches, fresh air and time together.</p>
-      <a class="button cream" href="#the-apartment"><span data-fr="Découvrir Papillon">Discover Papillon</span><span aria-hidden="true">↓</span></a>
+  <section id="top" class="hero" aria-labelledby="name">
+    <div class="panorama">
+      <img src="images/valley.webp" alt="An autumn impression of the Alps, peaks catching the last light above the village" data-alt="Évocation des Alpes en automne, au soleil couchant" width="1774" height="887" fetchpriority="high">
     </div>
-    <span class="hero-caption" data-fr="Notre nouvelle vision · Image de synthèse">Our new design vision · Renovation render</span>
-    <a class="hero-index" href="#spaces"><span>01 — 08</span><span data-fr="Voir les images ↗">Explore the imagery ↗</span></a>
-  </section>
-  <section class="facts shell" aria-label="At a glance">
-    <div><strong>10</strong><span data-fr="personnes">guests</span></div><div><strong>4</strong><span data-fr="chambres">bedrooms</span></div><div><strong>2</strong><span data-fr="jardins">gardens</span></div><div class="fact-text"><strong data-fr="À pied">On foot</strong><span data-fr="village & remontées">village & lifts</span></div>
-  </section>
-  <section class="intro shell section" id="the-apartment">
-    <div class="section-marker"><span>01</span><p class="eyebrow" data-fr="L’esprit du lieu">A sense of place</p></div>
-    <div class="intro-grid">
-      <h2 data-fr="Un peu plus haut.<br><em>Un peu plus ensemble.</em>">A little further away.<br><em>A little closer together.</em></h2>
-      <div class="intro-text"><p data-fr="Les premières traces dans la neige. Un dernier virage à vélo. Puis le plaisir de rentrer, de se retrouver autour de la table et de laisser la soirée s’étirer.">First tracks. One more trail. Then home, boots off, something good on the table and an evening with nowhere else to be.</p><p data-fr="Papillon, c’est votre point de départ à Samoëns : quatre chambres pour dix personnes, deux jardins, un local pour les skis et les vélos, et le village à pied.">Papillon is your base in Samoëns: four bedrooms for ten, front and rear gardens, ski and bike storage, and the village within walking distance.</p><a class="underlink" href="#enquire" data-fr="Préparer votre séjour ↗">Make yourself at home ↗</a></div>
+    <div class="invitation">
+      <a class="eyebrow" href="#map"><svg class="icon"><use href="#pin"/></svg><span data-fr="Samoëns, Haute-Savoie">Samoëns, French Alps</span></a>
+      <h1 id="name">Papillon</h1>
+      <p data-fr="Un appartement en chalet pour dix personnes.">A private chalet apartment for ten.</p>
+      <a class="pill outline" href="#the-apartment"><span data-fr="Découvrir l’appartement">Explore the apartment</span><svg class="icon down"><use href="#arrow"/></svg></a>
     </div>
-    <div class="design-note"><span class="note-mark" aria-hidden="true">i</span><p data-fr="<strong>Un nouveau chapitre se dessine.</strong> Les intérieurs et jardins présentés sont des visualisations de rénovation, pas des photos des équipements actuels. Le spa, le bar et le patio sont des aménagements envisagés. Consultez l’annonce Airbnb pour les photos et prestations disponibles avant de réserver."><strong>A new chapter, imagined.</strong> The interiors and gardens shown are renovation visualisations, not photographs of current facilities. The hot tub, bar and front patio are proposed designs. Check the Airbnb listing for current photographs and available amenities before booking.</p></div>
-  </section>
-  <section class="living-story shell">
-    <figure class="wide-image"><button class="image-open" data-photo="0" aria-label="View living room render"><img src="images/autumn/living.webp" width="1800" height="833" loading="lazy" alt="Proposed open-plan living and dining room"><span class="image-tag" data-fr="Visualisation du projet">Design visualisation</span><span class="expand" aria-hidden="true">↗</span></button><figcaption><span data-fr="Le salon, cœur de l’appartement">The living room, at the heart of it all</span><span>01</span></figcaption></figure>
-    <div class="living-copy"><p class="eyebrow" data-fr="Le plaisir de se retrouver">The art of doing very little</p><h2 data-fr="Du bois chaud.<br>Des matières douces.<br><em>Le temps pour soi.</em>">Warm wood.<br>Soft edges.<br><em>Time on your side.</em></h2><p data-fr="Chêne, lin et tons de sous-bois composent notre nouvelle palette. Un lieu pensé pour les retrouvailles, sans cérémonie.">Honeyed oak, linen and woodland tones set the direction for our new interiors. Relaxed, tactile and made for being together.</p></div>
-  </section>
-  <section class="spaces section" id="spaces">
-    <div class="shell section-heading"><div><p class="eyebrow" data-fr="02 — Les espaces">02 — Behind the doors</p><h2 data-fr="À chacun<br><em>son coin de calme.</em>">Room for everyone.<br><em>Space for yourself.</em></h2></div><p data-fr="Découvrez la nouvelle ambiance des chambres et des pièces de vie. Cliquez sur une image pour l’agrandir.">Explore the new look for the bedrooms and living spaces. Select an image to take a closer look.</p></div>
-    <div class="shell room-grid">
-      <figure><button class="image-open" data-photo="3" aria-label="View twin room render"><img src="images/autumn/twin.webp" width="853" height="1844" loading="lazy" alt="Twin bedroom in warm oak and olive — design visualisation"><span class="expand" aria-hidden="true">↗</span></button><figcaption><div><span class="eyebrow">01</span><h3 data-fr="Les nuits paisibles">The quiet nights</h3><p data-fr="Chambre twin · Visualisation">Twin room · Design visualisation</p></div></figcaption></figure>
-      <figure class="room-offset"><button class="image-open" data-photo="4" aria-label="View family room render"><img src="images/autumn/family.webp" width="853" height="1844" loading="lazy" alt="Family bedroom with four beds — design visualisation"><span class="expand" aria-hidden="true">↗</span></button><figcaption><div><span class="eyebrow">02</span><h3 data-fr="Le repaire de la tribu">The little adventurers</h3><p data-fr="Chambre pour quatre · Visualisation">Room for four · Design visualisation</p></div></figcaption></figure>
-      <figure><button class="image-open" data-photo="5" aria-label="View shower room render"><img src="images/autumn/shower.webp" width="853" height="1844" loading="lazy" alt="Stone and timber shower room — design visualisation"><span class="expand" aria-hidden="true">↗</span></button><figcaption><div><span class="eyebrow">03</span><h3 data-fr="Le retour au calme">The end-of-day ritual</h3><p data-fr="Pierre & bois · Visualisation">Stone & timber · Design visualisation</p></div></figcaption></figure>
+    <div class="reel">
+      <div class="scene-controls">
+        <button class="round" data-move="-1" aria-label="Previous view" data-label="Vue précédente"><svg class="icon left"><use href="#arrow"/></svg></button>
+        <button class="round" data-move="1" aria-label="Next view" data-label="Vue suivante"><svg class="icon"><use href="#arrow"/></svg></button>
+        <span class="number">01</span><span class="line"></span><span>04</span>
+      </div>
+      <div class="stills">
+        <button aria-pressed="true" aria-label="Autumn in the Alps" data-label="Les Alpes en automne"><img src="images/valley.webp" alt=""></button>
+        <button aria-pressed="false" aria-label="Living room design" data-label="Projet de salon"><img src="images/autumn/living.webp" alt="" fetchpriority="low"></button>
+        <button aria-pressed="false" aria-label="Rear garden design" data-label="Projet de jardin"><img src="images/autumn/rear-garden.webp" alt="" fetchpriority="low"></button>
+        <button aria-pressed="false" aria-label="Winter in the Grand Massif" data-label="Le Grand Massif en hiver"><img src="images/samoens-ski.jpg" alt="" fetchpriority="low"></button>
+      </div>
+      <span class="scene-caption" aria-live="polite"></span>
     </div>
-    <div class="gallery-action shell"><p data-fr="Quatre chambres · Deux salles de bains · Un appartement entier">Four bedrooms · Two bathrooms · One whole apartment</p><button class="underlink" type="button" data-photo="0" data-fr="Voir les 8 visualisations ↗">View all 8 visualisations ↗</button></div>
   </section>
-  <section class="gardens section" id="outside">
-    <div class="shell section-heading"><div><p class="eyebrow" data-fr="03 — Dehors aussi, on se retrouve">03 — A little more outside</p><h2 data-fr="Les soirées<br><em>n’ont pas d’horaire.</em>">Let the evening<br><em>take its time.</em></h2></div><p data-fr="Deux jardins, deux ambiances. Notre vision : des espaces où l’on prend le temps, du premier café au dernier verre.">Two gardens, two different moods. Our vision is simple: somewhere to linger, from the first coffee to the last glass.</p></div>
-    <figure class="garden-panorama"><button class="image-open" data-photo="1" aria-label="View rear garden concept"><img src="images/autumn/rear-garden.webp" width="1800" height="833" loading="lazy" alt="Proposed rear garden with hot tub, seating and bar"><span class="image-tag" data-fr="Jardin arrière · Projet de rénovation">Rear garden · Renovation concept</span><span class="expand" aria-hidden="true">↗</span></button></figure>
-    <div class="shell garden-details"><span class="eyebrow" data-fr="Le jardin arrière">The rear garden</span><h3 data-fr="L’automne, en bonne compagnie.">Autumn, in good company.</h3><p data-fr="Pierre naturelle, feuillages dorés et assises généreuses. Un spa et un bar extérieur font partie du projet, sous réserve de réalisation.">Natural stone, golden foliage and generous seating. A hot tub and outdoor bar are part of the proposed scheme, subject to completion.</p></div>
-    <div class="shell front-story"><div><p class="eyebrow" data-fr="Le patio avant · Notre proposition">The front patio · Our proposal</p><h2 data-fr="Le café du matin.<br><em>Ensemble, dehors.</em>">Morning coffee.<br><em>Outside, together.</em></h2><p data-fr="Transformer la cour en un patio convivial : bancs en bois, coussins en lin, plantations d’automne et cheminements dégagés. Un coin commun pour se retrouver.">A sociable courtyard with timber seating, linen cushions, autumn planting and clear paths to the doors and stairs. A shared corner to meet, talk and take the day slowly.</p></div><figure><button class="image-open" data-photo="2" aria-label="View proposed front patio"><img src="images/autumn/front-patio.webp" width="1800" height="833" loading="lazy" alt="Proposed communal front patio, retaining the existing stairs and building"><span class="image-tag" data-fr="Visualisation · Aménagement envisagé">Visualisation · Proposed layout</span><span class="expand" aria-hidden="true">↗</span></button></figure></div>
-  </section>
-  <section class="destination section shell" id="samoens">
-    <div class="section-marker"><span>04</span><p class="eyebrow" data-fr="Samoëns, toute l’année">Samoëns, all year round</p></div>
-    <div class="destination-layout"><div><h2 data-fr="La montagne<br><em>à votre rythme.</em>">The mountains.<br><em>At your pace.</em></h2><p data-fr="Un vrai village de Haute-Savoie, pour ceux qui aiment autant sortir que rentrer.">A real Haute-Savoie village, for people who enjoy coming home as much as heading out.</p><div class="season-tabs" role="tablist" aria-label="Seasons"><button id="tab-winter" role="tab" aria-controls="season-panel" aria-selected="true" data-season="winter" data-fr="Hiver">Winter</button><button id="tab-summer" role="tab" aria-controls="season-panel" aria-selected="false" tabindex="-1" data-season="summer" data-fr="Été">Summer</button><button id="tab-autumn" role="tab" aria-controls="season-panel" aria-selected="false" tabindex="-1" data-season="autumn" data-fr="Automne">Autumn</button></div><div id="season-panel" role="tabpanel" tabindex="0" aria-labelledby="tab-winter"><h3 id="season-title">First lift. Last run.</h3><p id="season-copy">Head for the Grand Massif, then return to the village for an unhurried evening. Ski storage keeps your kit out of the living space.</p></div><a class="underlink" href="https://www.samoens.com/en/" target="_blank" rel="noopener noreferrer" data-fr="Découvrir Samoëns ↗">Explore Samoëns ↗</a></div><figure class="mountain-image"><img src="images/samoens-ski.jpg" loading="lazy" width="1200" height="900" alt="Mountain panorama above Samoëns"><figcaption><span data-fr="Le Grand Massif, à l’horizon">The Grand Massif, on the horizon</span><a href="https://commons.wikimedia.org/wiki/File:View_toward_Samo%C3%ABns_from_below_T%C3%AAte_des_Saix.jpg" target="_blank" rel="noopener noreferrer">DimiTalen · CC0</a></figcaption></figure></div>
-  </section>
-  <section class="practical section shell" id="location"><div><p class="eyebrow" data-fr="Les choses simples">The practical things</p><h2 data-fr="Moins d’organisation.<br><em>Plus de vacances.</em>">Less organising.<br><em>More being here.</em></h2><a class="underlink" href="https://www.google.com/maps/search/?api=1&amp;query=46.0772963,6.7347829" target="_blank" rel="noopener noreferrer" data-fr="Nous situer sur Google Maps ↗">View on Google Maps ↗</a></div><div class="faqs">
-    <details><summary data-fr="Quelle est la capacité de l’appartement ?">How many people can stay?</summary><p data-fr="Jusqu’à dix personnes, réparties dans quatre chambres, avec deux salles de bains. Consultez l’annonce pour la configuration actuelle des couchages.">Up to ten guests across four bedrooms, with two bathrooms. See the listing for the current sleeping arrangements.</p></details>
-    <details><summary data-fr="Peut-on rejoindre le village et les remontées à pied ?">Can we walk to the village and lifts?</summary><p data-fr="Oui, le centre de Samoëns et les remontées sont accessibles à pied. L’adresse exacte et les indications d’arrivée sont communiquées avec la réservation.">Yes, Samoëns village and the lifts are within walking distance. The exact address and arrival directions are supplied with your booking.</p></details>
-    <details><summary data-fr="Y a-t-il un espace pour les skis et les vélos ?">Is there space for skis and bikes?</summary><p data-fr="Un espace de rangement est prévu pour les skis et les vélos. Pour tout besoin particulier, renseignez-vous auprès de l’hôte avant de réserver.">Ski and bike storage is available. Check any specific equipment requirements with the host before booking.</p></details>
-    <details><summary data-fr="Les images montrent-elles les équipements actuels ?">Do the images show the current facilities?</summary><p data-fr="Non. Les intérieurs et jardins présentés ici sont des visualisations du projet de rénovation. Le spa, le bar et le patio avant ne sont pas des prestations confirmées. Les photos, équipements, tarifs et conditions actuels figurent sur Airbnb.">No. The interior and garden imagery shows the proposed renovation. The hot tub, bar and front patio are not confirmed amenities. Current photographs, facilities, rates and terms are on Airbnb.</p></details>
-    <details><summary data-fr="Comment réserver ?">How do we book?</summary><p data-fr="La réservation se fait sur Airbnb : disponibilités, tarifs à jour, prestations incluses et conditions d’annulation y sont précisés.">Booking is through Airbnb, where you can check live availability, rates, included services and cancellation terms.</p></details>
-  </div></section>
-  <section class="booking section" id="enquire"><div class="shell"><p class="eyebrow" data-fr="Votre prochain séjour">Your next chapter</p><h2 data-fr="Réunissez les vôtres.<br><em>On vous garde une place.</em>">Bring your people.<br><em>Find your mountain days.</em></h2><p data-fr="Les disponibilités, photos actuelles et tarifs sont sur Airbnb.">Live dates, current photographs and pricing are on Airbnb.</p><a class="button cream" href="https://www.airbnb.com/rooms/1277621739729972893" target="_blank" rel="noopener noreferrer"><span data-fr="Voir les disponibilités sur Airbnb">Check availability on Airbnb</span><span aria-hidden="true">↗</span></a><span class="booking-small" data-fr="Appartement entier · 4 chambres · Jusqu’à 10 personnes">Entire apartment · 4 bedrooms · Up to 10 guests</span></div></section>
-  <section class="location-map section shell" id="map" aria-labelledby="map-heading">
-    <div class="section-heading">
-      <div><p class="eyebrow" data-fr="05 — Accès">05 — Getting here</p><h2 id="map-heading">Les Vallons,<br><em>Samoëns.</em></h2></div>
-      <div class="map-copy"><p data-fr="Le repère indique la sortie des Vallons, là où la route de Vallon d’en Bas rejoint la route de Sixt en direction du centre de Samoëns.">The pin marks the exit from Les Vallons, where Route de Vallon d’en Bas meets Route de Sixt towards Samoëns centre.</p><a class="underlink" href="https://www.google.com/maps/dir/?api=1&amp;destination=46.0772963,6.7347829" target="_blank" rel="noopener noreferrer" data-fr="Itinéraire jusqu’au croisement ↗">Directions to the junction ↗</a></div>
+  <ul class="facts" aria-label="Papillon">
+    <li><svg class="icon" viewBox="0 0 32 32"><circle cx="12" cy="10" r="5"/><path d="M3 26v-2a9 8 0 1 1 18 0v2M21 5a5 5 0 0 1 0 10m2 2q6 1 6 9"/></svg><span data-fr="10 personnes">10 guests</span></li>
+    <li><svg class="icon" viewBox="0 0 32 32"><path d="M3 26V8a2 2 0 0 1 2-2h22a2 2 0 0 1 2 2v18M3 23h26M3 16h26M7 16v-4q0-2 2-2h5a2 2 0 0 1 2 2v4-4a2 2 0 0 1 2-2h5q2 0 2 2v4"/></svg><span data-fr="4 chambres">4 bedrooms</span></li>
+    <li><svg class="icon" viewBox="0 0 32 32"><path d="M2 15h28m-26 0q0 10 7 10h10q7 0 7-10M6 15V7a3.5 3.5 0 0 1 7 0M10 8h6m-6 17-2 3m14-3 2 3"/></svg><span data-fr="2 salles de bains">2 bathrooms</span></li>
+    <li><svg class="icon" viewBox="0 0 32 32"><path d="M11 3 4 15h4L2 24h18l-6-9h4zM11 24v5M19 12l4-6 6 11h-4l5 7h-7m0 0v5"/></svg><span data-fr="2 jardins">2 gardens</span></li>
+    <li><svg class="icon" viewBox="0 0 32 32"><path d="m3 25 12-21 12 21H3zm16-14 3-5 9 19h-4M9 14l4 2 3-3 5 2"/></svg><span data-fr="Local skis et vélos">Ski &amp; bike storage</span></li>
+  </ul>
+  <section id="the-apartment" class="wrap block">
+    <div class="intro">
+      <div><p class="kicker" data-fr="L’appartement">The apartment</p>
+        <h2 data-fr="Sous le même <em>toit.</em>">Under one <em>roof.</em></h2>
+      </div>
+      <p class="copy" data-fr="À deux pas du village de Samoëns, côté Vallons, les portes du salon s’ouvrent sur le jardin. Le matin, on enfourche les vélos ou on rejoint la télécabine à pied. Le soir, chacun trouve sa place autour de la grande table.">On the Les Vallons side of Samoëns, the sitting room opens straight onto the garden. Ride out along the river or walk to the gondola. Back home, there’s a seat for everyone at the long oak table.</p>
     </div>
-    <iframe class="map-frame" title="Map showing the Vallons junction towards Samoëns centre" src="https://www.google.com/maps?q=46.0772963,6.7347829&amp;z=16&amp;output=embed" width="1280" height="480" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
-    <p class="map-caption" data-fr="L’adresse exacte de Papillon vous sera communiquée après la réservation.">You’ll receive Papillon’s exact address after booking.</p>
+    <div id="spaces">
+      <div class="gallery-head">
+        <div class="switch">
+          <button data-collection="design" aria-pressed="true" data-fr="Projet de rénovation">Renovation designs</button>
+          <button data-collection="current" aria-pressed="false" data-fr="Photos actuelles">Current photos</button>
+        </div>
+        <button class="text-link gallery-open"><svg class="icon"><use href="#grid"/></svg><span data-fr="Voir la galerie">View gallery</span><span class="count">(8)</span></button>
+      </div>
+      <div class="mosaic" id="outside">
+        <button data-photo="0"><img src="images/autumn/living.webp" alt="Living room renovation design" loading="lazy"><span>Living room</span></button>
+        <button data-photo="1"><img src="images/autumn/front-patio.webp" alt="Front patio design" loading="lazy"><span>Front patio</span></button>
+        <button data-photo="2"><img src="images/autumn/rear-garden.webp" alt="Rear garden design" loading="lazy"><span>Rear garden</span></button>
+      </div>
+      <p class="legend" aria-live="polite" data-fr="Images de synthèse. Le patio commun, le spa et le bar sont à l’étude.">Renovation visualisations. The shared front patio, hot tub and bar are proposed features.</p>
+    </div>
+  </section>
+
+  <section class="rooms wrap block">
+    <div class="bed-info"><p class="kicker" data-fr="Les quatre chambres">Sleeping arrangements</p>
+      <h2 data-fr="À chacun <em>sa chambre.</em>">Room for <em>ten.</em></h2>
+      <div class="room-list">
+        <button aria-pressed="true"><span>01</span><b data-fr="La chambre côté jardin">Garden double</b><small data-fr="1 lit double">1 double bed</small></button>
+        <button aria-pressed="false"><span>02</span><b data-fr="La chambre double">Double room</b><small data-fr="1 lit double">1 double bed</small></button>
+        <button aria-pressed="false"><span>03</span><b data-fr="La chambre à deux lits">Twin room</b><small data-fr="2 lits simples">2 single beds</small></button>
+        <button aria-pressed="false"><span>04</span><b data-fr="La chambre familiale">Family room</b><small data-fr="2 lits simples + lits superposés">2 singles + bunk beds</small></button>
+      </div>
+    </div>
+    <button class="room-photo" aria-label="Enlarge bedroom photo" data-label="Agrandir la photo de la chambre">
+      <img src="images/airbnb/bedroom-02.jpg" alt="Garden double" loading="lazy">
+      <span class="round"><svg class="icon"><use href="#out"/></svg></span>
+    </button>
+  </section>
+
+  <section id="samoens" class="seasons">
+    <div class="wrap">
+      <div class="season-head">
+        <h2 data-fr="Samoëns <em>au fil des saisons.</em>">A year in <em>Samoëns.</em></h2>
+        <div class="switch">
+          <button aria-pressed="true" data-fr="Hiver">Winter</button>
+          <button aria-pressed="false" data-fr="Été">Summer</button>
+          <button aria-pressed="false" data-fr="Automne">Autumn</button>
+        </div>
+      </div>
+      <div class="season-content" aria-live="polite">
+        <figure><img src="images/samoens-ski.jpg" loading="lazy" alt="Ski slopes above Samoëns"><figcaption>Grand Massif · DimiTalen</figcaption></figure>
+        <div class="guide">
+          <p class="eyebrow">Grand Massif</p>
+          <h3>First lift out</h3>
+          <p class="copy">Walk down to the Grand Massif Express and ride up to Samoëns 1600. Start on the slopes above the village, then ski across to Morillon for lunch.</p>
+          <a class="text-link" target="_blank" rel="noopener" href="https://www.grand-massif.com/en/trail-map/"><span>Explore the piste map</span><svg class="icon"><use href="#out"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="location" class="wrap block questions">
+    <div><p class="kicker" data-fr="Avant de venir">Before you arrive</p>
+      <h2 data-fr="Votre <em>séjour.</em>">Your <em>stay.</em></h2>
+      <div id="enquire"><a class="pill" data-plan href="https://www.airbnb.com/rooms/1277621739729972893" target="_blank" rel="noopener"><span data-fr="Choisir mes dates">Plan your stay</span><svg class="icon"><use href="#arrow"/></svg></a></div>
+    </div>
+    <div class="faq">
+      <details><summary data-fr="L’appartement est-il loué en entier ?">Do we have the whole apartment?</summary><p data-fr="Oui, les quatre chambres, les deux salles de bains et le séjour sont réservés à votre groupe de dix personnes maximum.">Yes. All four bedrooms, both bathrooms and the open-plan living space are yours for up to ten guests.</p></details>
+      <details><summary data-fr="Peut-on se déplacer à pied ?">Can we get around on foot?</summary><p data-fr="Le centre du village et la télécabine du Grand Massif Express sont accessibles à pied. Vous pouvez ranger vos skis et vos vélos sur place.">You can walk to the village centre and the Grand Massif Express gondola. There’s storage for skis and bikes at the apartment.</p></details>
+      <details><summary data-fr="Le spa et le patio sont-ils déjà installés ?">Are the hot tub and patio available?</summary><p data-fr="Pas pour le moment. Le spa, le bar de jardin et le patio commun font partie du projet de rénovation. Consultez les photos actuelles et la liste des équipements sur Airbnb.">Not yet. The hot tub, garden bar and shared front patio are part of the renovation designs. See the current photos in our gallery and check the amenities on Airbnb.</p></details>
+      <details><summary data-fr="Où consulter les tarifs et réserver ?">Where can we see prices and book?</summary><p><span data-fr="Indiquez vos dates et le nombre de voyageurs, puis consultez le prix total, les disponibilités et les conditions d’annulation sur ">Choose your dates and party size, then check live availability, the total price and cancellation terms on </span><a target="_blank" rel="noopener" href="https://www.airbnb.com/rooms/1277621739729972893">Airbnb</a>.</p></details>
+    </div>
+  </section>
+  <section id="map" class="map">
+    <div class="arrival">
+      <p class="kicker" data-fr="Accès">Getting here</p>
+      <h2>Les Vallons,<br><em>Samoëns.</em></h2>
+      <p class="copy" data-fr="Le repère indique le carrefour en T à la sortie des Vallons, où la route de Vallon d’en Bas rejoint la route de Sixt vers le centre du village. L’adresse exacte vous sera communiquée après la réservation.">The pin marks the T-junction as you leave Les Vallons for Samoëns centre, where Route de Vallon d’en Bas meets Route de Sixt. You’ll receive the apartment address after booking.</p>
+      <a class="text-link" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&amp;destination=46.0772963,6.7347829"><span data-fr="Itinéraire jusqu’au carrefour">Directions to the junction</span><svg class="icon"><use href="#out"/></svg></a>
+    </div>
+    <iframe title="Les Vallons · Route de Sixt, Samoëns" src="https://www.google.com/maps?q=46.0772963,6.7347829&amp;z=16&amp;output=embed" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
   </section>
 </main>
-<footer class="shell"><div class="footer-top"><a class="wordmark" href="#top"><img class="brand-mark" src="assets/papillon-mark.svg" width="48" height="44" alt=""><span class="brand-name">Papillon<span>SAMOËNS · HAUTE-SAVOIE</span></span></a><p data-fr="L’air des montagnes.<br>La douceur d’un chez-soi.">Mountain air.<br>A place to belong.</p><a class="underlink" href="#top" data-fr="En haut ↑">Back to top ↑</a></div><div class="footer-bottom"><span>© <span id="year">2026</span> Papillon</span><span data-fr="Images de rénovation non contractuelles.">Renovation imagery is illustrative, not contractual.</span><a href="https://www.airbnb.com/rooms/1277621739729972893" target="_blank" rel="noopener noreferrer">Airbnb ↗</a></div></footer>
-<a class="mobile-book" href="https://www.airbnb.com/rooms/1277621739729972893" target="_blank" rel="noopener noreferrer"><span data-fr="4 chambres · 10 personnes">4 bedrooms · 10 guests</span><strong data-fr="Voir les dates ↗">Check dates ↗</strong></a>
-<dialog id="lightbox" aria-label="Renovation image gallery"><div class="lightbox-head"><span data-fr="Papillon · La nouvelle vision">Papillon · The new vision</span><button id="close-gallery" aria-label="Close gallery">×</button></div><figure><img id="lightbox-image" src="images/autumn/living.webp" alt=""><figcaption id="lightbox-caption"></figcaption></figure><div class="lightbox-controls"><button id="previous-photo" aria-label="Previous image">←</button><span id="photo-count" aria-live="polite"></span><button id="next-photo" aria-label="Next image">→</button></div></dialog>
+<footer><div class="wrap">
+  <a href="#top" class="brand"><span class="butterfly"></span>Papillon</a>
+  <p>Les Vallons · 74340 Samoëns · France</p>
+  <a href="#top" class="text-link"><span data-fr="Haut de page">Back to top</span><svg class="icon up"><use href="#arrow"/></svg></a>
+</div></footer>
+
+<dialog id="viewer" aria-label="Galerie · Papillon">
+  <div class="viewer-head">
+    <div class="switch">
+      <button data-collection="design" aria-pressed="true" data-fr="Projet de rénovation">Renovation designs</button>
+      <button data-collection="current" aria-pressed="false" data-fr="Photos actuelles">Current photos</button>
+    </div>
+    <button class="round" id="dismiss" autofocus aria-label="Close" data-label="Fermer"><svg class="icon"><use href="#close"/></svg></button>
+  </div>
+  <div class="viewer-frame">
+    <button class="round" data-step="-1" aria-label="Previous image" data-label="Image précédente"><svg class="icon left"><use href="#arrow"/></svg></button>
+    <img id="photo" alt="">
+    <button class="round" data-step="1" aria-label="Next image" data-label="Image suivante"><svg class="icon"><use href="#arrow"/></svg></button>
+  </div>
+  <p id="caption" aria-live="polite"></p>
+  <div class="film"></div>
+</dialog>
 </body>
 </html>

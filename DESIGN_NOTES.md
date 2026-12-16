@@ -1,12 +1,12 @@
-# Papillon — Autumn editorial redesign
+# Papillon — Samoëns
 
-Papillon uses an original SVG butterfly outline in `assets/papillon-mark.svg`. The map and both Google Maps links point to the one-way exit from Les Vallons towards Samoëns centre (46.0772963, 6.7347829). [OpenStreetMap way 448662281](https://www.openstreetmap.org/way/448662281) ends at [node 4456516772](https://www.openstreetmap.org/node/4456516772) on Route de Sixt. The junction is an arrival landmark; the exact address is supplied after booking.
+Papillon uses an original SVG butterfly outline in `assets/papillon.svg`. The map and directions point to the one-way exit from Les Vallons towards Samoëns centre (46.0772963, 6.7347829). [OpenStreetMap way 448662281](https://www.openstreetmap.org/way/448662281) ends at [node 4456516772](https://www.openstreetmap.org/node/4456516772) on Route de Sixt. The junction is an arrival landmark; the exact address is supplied after booking.
 
 The existing GitHub Pages site and custom domain are preserved. No framework, build step, analytics or external font service is required.
 
 ## Direction
 
-Warm paper, woodland olive, honeyed timber and restrained rust accents. Large serif headings, asymmetric editorial layouts, generous imagery and direct booking links. English and French content is available throughout the guest journey. Mobile navigation, a persistent mobile booking link, keyboard-accessible seasonal tabs and a native dialog gallery are included.
+The opening panorama leads to a renovation gallery, current photos, an interactive sleeping plan and three seasonal guides. Instrument Serif and DM Sans are served locally with their OFL licences. A stay planner sends selected dates and guest counts to Airbnb, which determines availability, terms and prices.
 
 Hospitality references researched: [Aman](https://www.aman.com/), [Le Collectionist](https://www.lecollectionist.com/en/) and [Le Coucou](https://www.lecoucoumeribel.com/). The design takes cues from their image-led storytelling and restrained hierarchy, without copying their assets or layouts.
 
@@ -20,6 +20,6 @@ Booking destination: https://www.airbnb.com/rooms/1277621739729972893
 
 ## Maintenance and verification
 
-Edit `index.html`, `assets/papillon.css` and `assets/papillon.js`. Translations are in HTML `data-fr` attributes and the JavaScript season/gallery dictionaries. Language choice is stored locally; no data is transmitted.
+Edit `index.html`, `assets/stay.css` and `assets/stay.js`. Booking logic and styles are in `assets/plan.js` and `assets/plan.css`. Translations are in HTML data attributes and JavaScript. Language choice is stored locally. Seasonal illustrations are documented in IMAGE_PROMPTS.md; the winter image is by [DimiTalen, CC0](https://commons.wikimedia.org/wiki/File:View_toward_Samo%C3%ABns_from_below_T%C3%AAte_des_Saix.jpg).
 
-Run `node --check assets/papillon.js`, `python3 tests/check_site.py` and `git diff --check`. Preview the root using a static server. Check desktop and narrow-screen layouts, EN/FR, gallery next/previous and Escape, all three seasonal tabs, FAQ disclosure and booking links. GitHub Pages publishes the `main` branch; preserve `CNAME` and `.nojekyll`.
+Run `node --check assets/stay.js`, `node --check assets/plan.js`, `python3 tests/check_site.py` and `git diff --check`. Preview the root using a static server. Check desktop and narrow-screen layouts, EN/FR, gallery next/previous and Escape, seasonal guides, FAQ disclosures and booking links. GitHub Pages publishes the `main` branch; preserve `CNAME` and `.nojekyll`.
