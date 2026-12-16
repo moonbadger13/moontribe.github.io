@@ -1,6 +1,6 @@
 # Papillon — Autumn editorial redesign
 
-Rebranded to Papillon with an original SVG butterfly outline in `assets/papillon-mark.svg`. The bottom map marks the junction of Route de Vallon d'en Bas and Route de Sixt at 46.077214, 6.7348452. Junction coordinates were checked against OpenStreetMap node 291332714 and connected road ways 448662280 and 336480711. The marker is an arrival landmark; the exact entrance is supplied with the booking.
+Papillon uses an original SVG butterfly outline in `assets/papillon-mark.svg`. The map and both Google Maps links point to the one-way exit from Les Vallons towards Samoëns centre (46.0772963, 6.7347829). [OpenStreetMap way 448662281](https://www.openstreetmap.org/way/448662281) ends at [node 4456516772](https://www.openstreetmap.org/node/4456516772) on Route de Sixt. The junction is an arrival landmark; the exact address is supplied after booking.
 
 The existing GitHub Pages site and custom domain are preserved. No framework, build step, analytics or external font service is required.
 
