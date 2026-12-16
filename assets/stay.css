@@ -120,6 +120,7 @@ h2 em{font-weight:400}
 .room-list small{margin-left:auto;text-align:right}
 .room-photo{width:100%;aspect-ratio:1.44}
 .room-photo .round{position:absolute;right:20px;bottom:20px}
+.linen-note{position:absolute;left:16px;bottom:16px;color:white;background:#142c24b3;padding:5px 10px;border-radius:3px;font-size:12px}
 .seasons,footer,#viewer{background:var(--ink);color:var(--paper)}
 .seasons{padding:var(--gap) 0}
 .season-head{margin-bottom:56px;align-items:flex-end}

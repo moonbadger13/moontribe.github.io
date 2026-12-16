@@ -12,7 +12,7 @@ Hospitality references researched: [Aman](https://www.aman.com/), [Le Collection
 
 ## Images and accuracy
 
-All eight images in `images/autumn/` are renovation concepts. The living room and rear garden were newly rendered from the supplied reference renders. The front patio was newly rendered from the supplied raw courtyard photograph, retaining the building, stairs and access routes. The five earlier bedroom, bathroom and passage renders were retained because they already match the oak, linen and olive palette. All were encoded as optimised WebP assets.
+The twelve images in `images/autumn/` are visualisations. The living room and rear garden use the supplied renders as references. The front patio uses the raw courtyard photograph, retaining the building, stairs and access routes. The four bedroom views reproduce the original listing layouts with white sheets and forest-green throws. The taller bedroom and corridor designs use the same linen palette. The Current photos gallery uses only original images from `images/airbnb/`.
 
 The proposed hot tub, bar and communal patio must not be described as completed amenities. On-page captions, the introduction, FAQ and booking copy direct visitors to the Airbnb listing for current photographs and facilities. Existing source photographs remain in the repository. No unverified reviews or ratings are displayed.
 

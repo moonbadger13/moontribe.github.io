@@ -28,9 +28,11 @@ for ref in parser.refs:
         assert (ROOT / ref).is_file(), f'Missing file: {ref}'
 for img in parser.images:
     assert 'alt' in img, 'Image missing alternative text'
-for name in ['living', 'rear-garden', 'front-patio', 'twin', 'family', 'shower', 'hallway', 'passage']:
+designs = ['living', 'rear-garden', 'front-patio', 'twin', 'family', 'shower', 'hallway', 'passage']
+designs.extend(f'bedroom-{n:02d}' for n in range(1, 5))
+for name in designs:
     assert (ROOT / f'images/autumn/{name}.webp').is_file(), name
 assert (ROOT / 'CNAME').read_text().strip() == 'moontribe.app'
 assert (ROOT / '.nojekyll').exists()
 assert '1277621739729972893' in (ROOT / 'index.html').read_text()
-print(f'PASS: {len(parser.ids)} anchors, {len(parser.refs)} references, {len(parser.images)} images, 8 gallery assets, custom domain and booking link')
+print(f'PASS: {len(parser.ids)} anchors, {len(parser.refs)} references, {len(parser.images)} images, {len(designs)} gallery designs, custom domain and booking link')

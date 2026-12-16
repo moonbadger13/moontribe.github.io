@@ -69,11 +69,18 @@
   on('[data-move]', b => showScene(scene + Number(b.dataset.move)));
   swipe(one('.hero'), delta => showScene(scene + delta));
 
+  const bedrooms = [
+    ['bedroom-02','Garden double','La chambre côté jardin'],
+    ['bedroom-03','Double room','La chambre double'],
+    ['bedroom-01','Twin room','La chambre à deux lits'],
+    ['bedroom-04','Family room','La chambre familiale']
+  ];
   const photos = {
     design: [
       ['living','The sitting room','Le salon'],
       ['front-patio','Shared front patio','Patio commun'],
       ['rear-garden','Rear garden','Jardin arrière'],
+      ...bedrooms,
       ['twin','Twin bedroom','Chambre à deux lits'],
       ['family','Family bedroom','Chambre familiale'],
       ['shower','Walk-in shower','Douche à l’italienne'],
@@ -86,10 +93,7 @@
       ['listing-03','Garden seating','Le salon de jardin'],
       ['listing-01','The open-plan living space','La pièce à vivre'],
       ['listing-05','The dining table','La table à manger'],
-      ['bedroom-02','Garden double','La chambre côté jardin'],
-      ['bedroom-03','Double room','La chambre double'],
-      ['bedroom-01','Twin room','La chambre à deux lits'],
-      ['bedroom-04','Family room','La chambre familiale']
+      ...bedrooms
     ]
   };
   const photoPath = (key, file) => key === 'design' ? 'images/autumn/' + file + '.webp' : 'images/airbnb/' + file + '.jpg';
@@ -154,12 +158,12 @@
   function chooseRoom(i) {
     room = i;
     press(all('.room-list button'), i);
-    populate(one('.room-photo img'), 'current', i + 5);
+    populate(one('.room-photo img'), 'design', photos.design.indexOf(bedrooms[i]));
   }
   on('.room-list button', (_, i) => chooseRoom(i));
   on('.room-photo', () => {
-    setCollection('current');
-    openViewer(room + 5);
+    setCollection('design');
+    openViewer(photos.design.indexOf(bedrooms[room]));
   });
 
   const seasons = [
