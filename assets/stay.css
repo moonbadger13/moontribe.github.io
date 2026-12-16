@@ -146,6 +146,14 @@ details[open] summary:after{content:"−"}
 .map{background:#e9e9df;grid-template-columns: .86fr 1.14fr;gap:0}
 .arrival{padding:clamp(58px,6vw,140px) var(--edge)}
 .arrival .copy{margin-top:24px;max-width:50ch}
+.walks{margin-top:28px;max-width:34rem}
+.walks p:first-child{font-weight:600;font-size:14px;margin-bottom:12px}
+.walks a{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:12px;border-top:1px solid var(--rule);padding:14px 0;font-size:16px;font-weight:500;line-height:1.35}
+.walks a:last-of-type{border-bottom:1px solid var(--rule)}
+.walks a:hover{color:var(--rust)}
+.walks small{display:block;color:var(--quiet);font-size:13px;font-weight:400;margin-top:3px}
+.walks strong{font:400 clamp(26px,2.3vw,36px)/1 var(--serif);white-space:nowrap}
+.walks .icon{width:16px}
 .map iframe{height:100%;width:100%;border:0;min-height:420px}
 footer .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:52px}
 footer p{font-size:14px;opacity:.8}

@@ -173,8 +173,8 @@
       credit:['Grand Massif · DimiTalen','Grand Massif · DimiTalen'],
       area:'Grand Massif',
       title:['First lift out','Première montée'],
-      body:['Walk down to the Grand Massif Express and ride up to Samoëns 1600. Start on the slopes above the village, then ski across to Morillon for lunch.',
-        'Rejoignez le Grand Massif Express à pied et montez à Samoëns 1600. Après quelques pistes au-dessus du village, partez à skis déjeuner à Morillon.'],
+      body:['Walk to the Grand Massif Express in walking boots. Hire a heated locker at Samoëns 1600 and your skis and ski boots will be waiting at the top each morning.',
+        'Rejoignez le Grand Massif Express en chaussures de marche. Louez un casier chauffant à Samoëns 1600 pour y retrouver vos skis et vos chaussures de ski chaque matin, à la sortie de la télécabine.'],
       link:['Explore the piste map','Voir le plan des pistes'],
       url:['https://www.grand-massif.com/en/trail-map/','https://www.grand-massif.com/plan-des-pistes/']
     },{
@@ -225,6 +225,8 @@
     document.title = text(englishTitle,'Papillon — Appartement en chalet à Samoëns, Haute-Savoie');
     all('[data-lang]').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === language));
     translated.forEach(([el, en]) => el.innerHTML = text(en, el.dataset.fr));
+    const lockers = one('.lockers');
+    lockers.href = lockers.href.replace(/\/(en\/)?commerce-service\//, text('/en/commerce-service/', '/commerce-service/'));
     labels.forEach(([el, en]) => el.setAttribute('aria-label', text(en, el.dataset.label)));
     showScene(scene);
     panorama.lastElementChild.alt = stills[scene].getAttribute('aria-label');
