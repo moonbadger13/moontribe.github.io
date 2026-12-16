@@ -173,8 +173,8 @@
       credit:['Grand Massif · DimiTalen','Grand Massif · DimiTalen'],
       area:'Grand Massif',
       title:['First lift out','Première montée'],
-      body:['Walk to the Grand Massif Express in walking boots. Hire a heated locker at Samoëns 1600 and your skis and ski boots will be waiting at the top each morning.',
-        'Rejoignez le Grand Massif Express en chaussures de marche. Louez un casier chauffant à Samoëns 1600 pour y retrouver vos skis et vos chaussures de ski chaque matin, à la sortie de la télécabine.'],
+      body:['Take the riverside path to the Grand Massif Express in your walking boots. Hire a heated locker at Samoëns 1600 and your skis and ski boots will be waiting at the top each morning.',
+        'En chaussures de marche, longez le Giffre jusqu’au Grand Massif Express. Louez un casier chauffant à Samoëns 1600 pour y retrouver vos skis et vos chaussures de ski chaque matin, à la sortie de la télécabine.'],
       link:['Explore the piste map','Voir le plan des pistes'],
       url:['https://www.grand-massif.com/en/trail-map/','https://www.grand-massif.com/plan-des-pistes/']
     },{

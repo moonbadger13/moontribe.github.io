@@ -8,9 +8,8 @@ The existing GitHub Pages site and custom domain are preserved. No framework, bu
 
 Distances are rounded from the public Vallons pin, not a private address. Measured along paths and streets in [OpenStreetMap](https://www.openstreetmap.org/copyright) at a brisk 6 km/h (100 m/min), without ski equipment:
 
-- [Grand Massif Express main entrance](https://www.openstreetmap.org/node/3664543005): 1,482 m via Route du Nant d’Ant and Route du Grand Massif, shown as 1.5 km / 15 minutes. The map link includes a waypoint to favour the paved route.
+- [Grand Massif Express main entrance](https://www.openstreetmap.org/node/3664543005): about 1.3 km / 13 minutes. Follow Chemin du Mouneau and Chemin Sur la Ville to the [footpath](https://www.openstreetmap.org/way/612374466), then the [Clévieu footbridge](https://www.openstreetmap.org/way/85276161) (around 720 m from the junction). The [Samoëns tourist office walking trail](https://www.samoens.com/itineraire/itineraire-pedestre-le-village-de-vallon-et-les-digues-du-giffre/) follows the Giffre for another 500 m to the [lift signpost](https://www.openstreetmap.org/node/12949723746), with about 100 m left to the station. These three landmarks are the map waypoints.
 - [Grande Rue](https://www.openstreetmap.org/node/3987099137) beside Place du Gros Tilleul: 992 m via Route de Sixt, shown as 1 km / 10 minutes.
-- [Le Mazot](https://www.openstreetmap.org/way/126623109), 452 Chemin Sur la Ville: about 390 m via Chemin du Mouneau to the pizzeria, shown as 400 m / 4 minutes.
 
 [Samoëns Tourist Office](https://www.samoens.com/en/commerce-service/consignes-a-ski-roland-gay-skiset-a-larrivee-de-la-telecabine-grand-massif-express/) lists paid heated lockers at the upper station, beside Lou Caboëns.
 
